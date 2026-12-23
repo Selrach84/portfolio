@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Integration Test Harness · Charles Denzel Segovia</title>
+  <meta name="description" content="One audit caught two command names pointing to the same tool. I built a shared check for API and browser tools that identifies duplicate implementations.">
+  <link rel="canonical" href="https://selrach84.github.io/portfolio/work/integration-harness/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Integration Test Harness · Charles Denzel Segovia">
+  <meta property="og:description" content="One audit caught two command names pointing to the same tool. I built a shared check for API and browser tools that identifies duplicate implementations.">
+  <meta property="og:url" content="https://selrach84.github.io/portfolio/work/integration-harness/">
+  <meta property="og:image" content="https://selrach84.github.io/portfolio/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Charles Denzel Segovia. I build AI agents that know when to call a person.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#14b4e8">
+  <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/geist.woff2" crossorigin>
+  <script>try{const t=localStorage.getItem('cds-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="../../style.css">
+  <script type="module" src="../../app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="logo" href="../../#top"><svg viewBox="0 0 100 48" aria-hidden="true"><use href="#cds"/></svg><span>Charles Denzel Segovia</span></a>
+    <nav aria-label="Main">
+      <a href="../../#cases">Work</a>
+      <a class="roomy" href="../../#code">Code</a>
+      <a class="roomy" href="../../#services">Services</a>
+      <a href="../../#about">About</a>
+      <a href="../../#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Switch between light and dark" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg></button>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+
+    <article id="top" class="story">
+      <header class="hero">
+        <div class="wrap">
+          <a class="more" href="../../#cases">All projects</a>
+          <h1>Integration Test Harness</h1>
+          <p>One audit caught two command names pointing to the same tool.</p>
+        </div>
+      </header>
+      <div class="wrap">
+        <div class="pair">
+          <section><h2>The problem</h2><p>Counting command names overstated how many distinct integrations were available to agents.</p></section>
+          <section><h2>What I built</h2><p>I built a shared check for API and browser tools that identifies duplicate implementations.</p></section>
+        </div>
+        <section class="outcome"><h2>What happened</h2><p>A verification run found 35 executable names backed by 34 distinct implementations.</p></section>
+        <section class="deep"><h2>Two names, one point of failure</h2><div><p>A fallback is only useful if it fails differently from the thing it replaces. When two commands are copies of one program, they break together, and the fleet believes it has a backup it doesn’t have.</p><p>So the audit ignores names. It follows each command to the real file and compares a SHA-256 hash of the contents. It also scans the machine every time, because an old inventory listed 4 integrations where a live scan found 11.</p></div></section>
+        <section class="how"><h2>How it works</h2>
+          <ol>
+            <li><h3>Find</h3><p>Inventory available commands.</p></li>
+            <li><h3>Route</h3><p>Choose the API route first, with browser automation as a fallback.</p></li>
+            <li><h3>Compare</h3><p>Compare implementations to identify identical copies.</p></li>
+            <li><h3>Audit</h3><p>Report the number of distinct tools and flag duplicate names.</p></li>
+          </ol></section>
+        <dl class="facts"><div><dt>Status</dt><dd>Verified</dd></div><div><dt>Field</dt><dd>Developer tools, Automation</dd></div><div><dt>Built with</dt><dd>CLI automation, REST APIs, browser automation</dd></div><div><dt>Code</dt><dd><a href="https://github.com/Selrach84/selected-projects/tree/main/dual-cli">Public edition on GitHub</a></dd></div><div><dt>Write-up</dt><dd><a href="https://github.com/Selrach84/dual-cli-harness">Design notes on GitHub</a></dd></div></dl>
+        <aside class="ask"><p>Have a similar problem?</p><a class="btn" href="mailto:csegovia3409702@gmail.com?subject=About%20Integration%20Test%20Harness">Email Charles</a></aside>
+        <nav class="turn" aria-label="More projects"><a href="../competitor-audit/"><small>Previous</small>Competitor Research Audit</a><a href="../qa-classifier/"><small>Next</small>Two-Agent QA Classifier</a></nav>
+      </div>
+    </article>
+  </main>
+  <footer class="wrap foot">
+    <span>Charles Denzel Segovia, Lapu-Lapu City, Cebu</span>
+    <nav aria-label="Footer">
+      <a href="https://github.com/Selrach84">GitHub</a>
+      <a href="https://www.linkedin.com/in/charles-denzel-segovia-6453b740/">LinkedIn</a>
+      <a href="../../assets/Charles-Segovia-Resume.pdf">Résumé</a>
+      <a href="#top">Back to top</a>
+    </nav>
+  </footer>
+  <svg width="0" height="0" class="defs" aria-hidden="true"><symbol id="cds" viewBox="0 0 100 48"><g transform="translate(15,8) skewX(-18)" fill="currentColor"><path d="M27 0H12Q0 0 0 12v8q0 12 12 12h12v-8H13q-5 0-5-5v-6q0-5 5-5h14Z"/><path fill-rule="evenodd" d="M30 0h15q14 0 14 14v4q0 14-14 14H30Zm8 8v16h6q7 0 7-7v-2q0-7-7-7Z"/><path d="M87 0H71q-10 0-10 10t10 10h6q4 0 4 2t-4 2H61v8h17q11 0 11-10T78 12h-6q-3 0-3-2t3-2h15Z"/><path fill="#ffc230" d="M-4-3h7v7h-7z"/></g></symbol></svg>
+</body>
+</html>

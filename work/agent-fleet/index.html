@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent Fleet Operations · Charles Denzel Segovia</title>
+  <meta name="description" content="Health checks and recovery across 11 virtual machines. I added recurring checks for the tools and schedules that agents depended on across the fleet.">
+  <link rel="canonical" href="https://selrach84.github.io/portfolio/work/agent-fleet/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Agent Fleet Operations · Charles Denzel Segovia">
+  <meta property="og:description" content="Health checks and recovery across 11 virtual machines. I added recurring checks for the tools and schedules that agents depended on across the fleet.">
+  <meta property="og:url" content="https://selrach84.github.io/portfolio/work/agent-fleet/">
+  <meta property="og:image" content="https://selrach84.github.io/portfolio/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Charles Denzel Segovia. I build AI agents that know when to call a person.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#14b4e8">
+  <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/geist.woff2" crossorigin>
+  <script>try{const t=localStorage.getItem('cds-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="../../style.css">
+  <script type="module" src="../../app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="logo" href="../../#top"><svg viewBox="0 0 100 48" aria-hidden="true"><use href="#cds"/></svg><span>Charles Denzel Segovia</span></a>
+    <nav aria-label="Main">
+      <a href="../../#cases">Work</a>
+      <a class="roomy" href="../../#code">Code</a>
+      <a class="roomy" href="../../#services">Services</a>
+      <a href="../../#about">About</a>
+      <a href="../../#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Switch between light and dark" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg></button>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+
+    <article id="top" class="story">
+      <header class="hero">
+        <div class="wrap">
+          <a class="more" href="../../#cases">All projects</a>
+          <h1>Agent Fleet Operations</h1>
+          <p>Health checks and recovery across 11 virtual machines.</p>
+        </div>
+      </header>
+      <div class="wrap">
+        <div class="pair">
+          <section><h2>The problem</h2><p>A running server could still have a broken integration or a scheduled job that had stopped doing useful work.</p></section>
+          <section><h2>What I built</h2><p>I added recurring checks for the tools and schedules that agents depended on across the fleet.</p></section>
+        </div>
+        <section class="outcome"><h2>What happened</h2><p>I operated 11 virtual machines running 70 integration tools, with automated checks and self-healing schedules.</p></section>
+        <section class="deep"><h2>When the monitor was the problem</h2><div><p>One health report showed six failures. I traced each one before touching anything. Two were bugs in the monitoring itself, so restarting everything red would have restarted two healthy services.</p><p>Two rules came out of failures like these. A check that can’t run reports “unknown”, never “unhealthy”. And a service only counts as connected when it returns real business data, because a logged-out session can still answer with a successful status and a login page.</p></div></section>
+        <section class="how"><h2>How it works</h2>
+          <ol>
+            <li><h3>Inventory</h3><p>Track the integration tools available to agents on each virtual machine.</p></li>
+            <li><h3>Probe</h3><p>Run scheduled checks against the actual commands and inspect their results.</p></li>
+            <li class="human"><h3>Recover</h3><p>Restart recurring schedules that have failed. A logged-out session waits for someone to sign in.</p><small>A person signs in again</small></li>
+            <li><h3>Verify</h3><p>Recheck the affected tool and separate warnings from failures that need attention.</p></li>
+          </ol></section>
+        <dl class="facts"><div><dt>For</dt><dd>Real estate consulting firm, USA</dd></div><div><dt>When</dt><dd>July to September 2026, contract</dd></div><div><dt>Status</dt><dd>Operated</dd></div><div><dt>Field</dt><dd>Infrastructure, Monitoring</dd></div><div><dt>Built with</dt><dd>Linux, Bash, systemd, cron</dd></div><div><dt>Write-up</dt><dd><a href="https://github.com/Selrach84/dual-cli-harness/blob/main/docs/definition-of-done.md">Design notes on GitHub</a></dd></div></dl>
+        <aside class="ask"><p>Have a similar problem?</p><a class="btn" href="mailto:csegovia3409702@gmail.com?subject=About%20Agent%20Fleet%20Operations">Email Charles</a></aside>
+        <nav class="turn" aria-label="More projects"><a href="../knowledge-search/"><small>Previous</small>Obsidian Knowledge Search</a><a href="../api-performance/"><small>Next</small>API Client Performance</a></nav>
+      </div>
+    </article>
+  </main>
+  <footer class="wrap foot">
+    <span>Charles Denzel Segovia, Lapu-Lapu City, Cebu</span>
+    <nav aria-label="Footer">
+      <a href="https://github.com/Selrach84">GitHub</a>
+      <a href="https://www.linkedin.com/in/charles-denzel-segovia-6453b740/">LinkedIn</a>
+      <a href="../../assets/Charles-Segovia-Resume.pdf">Résumé</a>
+      <a href="#top">Back to top</a>
+    </nav>
+  </footer>
+  <svg width="0" height="0" class="defs" aria-hidden="true"><symbol id="cds" viewBox="0 0 100 48"><g transform="translate(15,8) skewX(-18)" fill="currentColor"><path d="M27 0H12Q0 0 0 12v8q0 12 12 12h12v-8H13q-5 0-5-5v-6q0-5 5-5h14Z"/><path fill-rule="evenodd" d="M30 0h15q14 0 14 14v4q0 14-14 14H30Zm8 8v16h6q7 0 7-7v-2q0-7-7-7Z"/><path d="M87 0H71q-10 0-10 10t10 10h6q4 0 4 2t-4 2H61v8h17q11 0 11-10T78 12h-6q-3 0-3-2t3-2h15Z"/><path fill="#ffc230" d="M-4-3h7v7h-7z"/></g></symbol></svg>
+</body>
+</html>

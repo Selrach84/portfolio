@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ERP Order Assistant · Charles Denzel Segovia</title>
+  <meta name="description" content="Purchase orders become drafts that staff approve. I connected email and Telegram to ERPNext and kept a staff member in charge of submitting each order.">
+  <link rel="canonical" href="https://selrach84.github.io/portfolio/work/erp-order-assistant/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ERP Order Assistant · Charles Denzel Segovia">
+  <meta property="og:description" content="Purchase orders become drafts that staff approve. I connected email and Telegram to ERPNext and kept a staff member in charge of submitting each order.">
+  <meta property="og:url" content="https://selrach84.github.io/portfolio/work/erp-order-assistant/">
+  <meta property="og:image" content="https://selrach84.github.io/portfolio/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Charles Denzel Segovia. I build AI agents that know when to call a person.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#14b4e8">
+  <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/geist.woff2" crossorigin>
+  <script>try{const t=localStorage.getItem('cds-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="../../style.css">
+  <script type="module" src="../../app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="logo" href="../../#top"><svg viewBox="0 0 100 48" aria-hidden="true"><use href="#cds"/></svg><span>Charles Denzel Segovia</span></a>
+    <nav aria-label="Main">
+      <a href="../../#cases">Work</a>
+      <a class="roomy" href="../../#code">Code</a>
+      <a class="roomy" href="../../#services">Services</a>
+      <a href="../../#about">About</a>
+      <a href="../../#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Switch between light and dark" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg></button>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+
+    <article id="top" class="story">
+      <header class="hero">
+        <div class="wrap">
+          <a class="more" href="../../#cases">All projects</a>
+          <h1>ERP Order Assistant</h1>
+          <p>Purchase orders become drafts that staff approve.</p>
+        </div>
+      </header>
+      <div class="wrap">
+        <div class="pair">
+          <section><h2>The problem</h2><p>Staff needed to answer order questions and re-enter purchase orders without exposing another customer’s records.</p></section>
+          <section><h2>What I built</h2><p>I connected email and Telegram to ERPNext and kept a staff member in charge of submitting each order.</p></section>
+        </div>
+        <section class="outcome"><h2>What happened</h2><p>The deployed assistant handles customer lookups and prepares sales orders. Staff retain final approval and supervisors handle exceptions.</p></section>
+        <section class="deep"><h2>What the live checks caught</h2><div><p>A reply that sounds right doesn’t prove the right thing happened. I built probes that compare the ERP records with the emails the assistant actually sent.</p><p>They found three kinds of problem: customers who could be mistaken for each other, missing mail headers, and units of measure that didn’t match the ERP item.</p></div></section>
+        <section class="how"><h2>How it works</h2>
+          <ol>
+            <li><h3>Intake</h3><p>Read the request and collect its attachments from email or Telegram.</p></li>
+            <li><h3>Identify</h3><p>Match the customer before looking up orders, deliveries or invoices. Escalate ambiguous matches.</p></li>
+            <li><h3>Draft</h3><p>Prepare a sales order draft with the purchase order attached. Check item units against the ERP record.</p></li>
+            <li class="human"><h3>Approve</h3><p>Leave submission to staff and verify outgoing messages against the customer record.</p><small>Staff submit the order</small></li>
+          </ol></section>
+        <dl class="facts"><div><dt>When</dt><dd>December 2026</dd></div><div><dt>Status</dt><dd>Deployed</dd></div><div><dt>Field</dt><dd>Customer service, Order intake</dd></div><div><dt>Built with</dt><dd>ERPNext, Frappe, Telegram, email</dd></div></dl>
+        <aside class="ask"><p>Have a similar problem?</p><a class="btn" href="mailto:csegovia3409702@gmail.com?subject=About%20ERP%20Order%20Assistant">Email Charles</a></aside>
+        <nav class="turn" aria-label="More projects"><a href="../qa-classifier/"><small>Previous</small>Two-Agent QA Classifier</a><a href="../knowledge-search/"><small>Next</small>Obsidian Knowledge Search</a></nav>
+      </div>
+    </article>
+  </main>
+  <footer class="wrap foot">
+    <span>Charles Denzel Segovia, Lapu-Lapu City, Cebu</span>
+    <nav aria-label="Footer">
+      <a href="https://github.com/Selrach84">GitHub</a>
+      <a href="https://www.linkedin.com/in/charles-denzel-segovia-6453b740/">LinkedIn</a>
+      <a href="../../assets/Charles-Segovia-Resume.pdf">Résumé</a>
+      <a href="#top">Back to top</a>
+    </nav>
+  </footer>
+  <svg width="0" height="0" class="defs" aria-hidden="true"><symbol id="cds" viewBox="0 0 100 48"><g transform="translate(15,8) skewX(-18)" fill="currentColor"><path d="M27 0H12Q0 0 0 12v8q0 12 12 12h12v-8H13q-5 0-5-5v-6q0-5 5-5h14Z"/><path fill-rule="evenodd" d="M30 0h15q14 0 14 14v4q0 14-14 14H30Zm8 8v16h6q7 0 7-7v-2q0-7-7-7Z"/><path d="M87 0H71q-10 0-10 10t10 10h6q4 0 4 2t-4 2H61v8h17q11 0 11-10T78 12h-6q-3 0-3-2t3-2h15Z"/><path fill="#ffc230" d="M-4-3h7v7h-7z"/></g></symbol></svg>
+</body>
+</html>

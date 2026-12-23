@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Echo Meeting Notes · Charles Denzel Segovia</title>
+  <meta name="description" content="Meeting audio becomes notes in Obsidian, with no bot in the call. I built a local-first meeting tool with a browser extension, a native helper and a choice of summary models.">
+  <link rel="canonical" href="https://selrach84.github.io/portfolio/work/echo/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Echo Meeting Notes · Charles Denzel Segovia">
+  <meta property="og:description" content="Meeting audio becomes notes in Obsidian, with no bot in the call. I built a local-first meeting tool with a browser extension, a native helper and a choice of summary models.">
+  <meta property="og:url" content="https://selrach84.github.io/portfolio/work/echo/">
+  <meta property="og:image" content="https://selrach84.github.io/portfolio/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Charles Denzel Segovia. I build AI agents that know when to call a person.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#14b4e8">
+  <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/geist.woff2" crossorigin>
+  <script>try{const t=localStorage.getItem('cds-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="../../style.css">
+  <script type="module" src="../../app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="logo" href="../../#top"><svg viewBox="0 0 100 48" aria-hidden="true"><use href="#cds"/></svg><span>Charles Denzel Segovia</span></a>
+    <nav aria-label="Main">
+      <a href="../../#cases">Work</a>
+      <a class="roomy" href="../../#code">Code</a>
+      <a class="roomy" href="../../#services">Services</a>
+      <a href="../../#about">About</a>
+      <a href="../../#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Switch between light and dark" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg></button>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+
+    <article id="top" class="story">
+      <header class="hero">
+        <div class="wrap">
+          <a class="more" href="../../#cases">All projects</a>
+          <h1>Echo Meeting Notes</h1>
+          <p>Meeting audio becomes notes in Obsidian, with no bot in the call.</p>
+        </div>
+      </header>
+      <div class="wrap">
+        <div class="pair">
+          <section><h2>The problem</h2><p>Reviewing a recorded meeting meant replaying the call to find who said what.</p></section>
+          <section><h2>What I built</h2><p>I built a local-first meeting tool with a browser extension, a native helper and a choice of summary models.</p></section>
+        </div>
+        <section class="outcome"><h2>What happened</h2><p>Echo saves a transcript and summary alongside existing notes. With Deepgram, the transcript also shows who said what.</p></section>
+        <section class="deep"><h2>Private, or labeled by speaker</h2><div><p>Whisper runs inside the browser with no account, so the audio stays on the machine. It doesn’t separate speakers. Deepgram does, and streams live captions, but the audio goes to its servers.</p><p>I kept both and left the choice to the person recording. Summaries are optional too, because they send the transcript to Claude or GPT.</p></div></section>
+        <section class="how"><h2>How it works</h2>
+          <ol>
+            <li><h3>Capture</h3><p>Capture meeting audio with a Chrome extension and macOS helper.</p></li>
+            <li><h3>Transcribe</h3><p>Run Whisper in the browser, or stream to Deepgram for live captions.</p></li>
+            <li><h3>Speakers</h3><p>With Deepgram, label who is speaking. Local Whisper leaves speakers unlabeled.</p></li>
+            <li><h3>Export</h3><p>Summarize the discussion and export it to Obsidian.</p></li>
+          </ol></section>
+        <dl class="facts"><div><dt>For</dt><dd>MagnifAI, my own company</dd></div><div><dt>Status</dt><dd>Built</dd></div><div><dt>Field</dt><dd>Productivity, Transcription</dd></div><div><dt>Built with</dt><dd>Chrome MV3, macOS, Whisper, Obsidian</dd></div><div><dt>Code</dt><dd><a href="https://github.com/Selrach84/selected-projects/tree/main/echo">Public edition on GitHub</a></dd></div></dl>
+        <aside class="ask"><p>Have a similar problem?</p><a class="btn" href="mailto:csegovia3409702@gmail.com?subject=About%20Echo%20Meeting%20Notes">Email Charles</a></aside>
+        <nav class="turn" aria-label="More projects"><a href="../sophie-sales-assistant/"><small>Previous</small>Sophie Sales Assistant</a><a href="../receiptiq/"><small>Next</small>ReceiptIQ</a></nav>
+      </div>
+    </article>
+  </main>
+  <footer class="wrap foot">
+    <span>Charles Denzel Segovia, Lapu-Lapu City, Cebu</span>
+    <nav aria-label="Footer">
+      <a href="https://github.com/Selrach84">GitHub</a>
+      <a href="https://www.linkedin.com/in/charles-denzel-segovia-6453b740/">LinkedIn</a>
+      <a href="../../assets/Charles-Segovia-Resume.pdf">Résumé</a>
+      <a href="#top">Back to top</a>
+    </nav>
+  </footer>
+  <svg width="0" height="0" class="defs" aria-hidden="true"><symbol id="cds" viewBox="0 0 100 48"><g transform="translate(15,8) skewX(-18)" fill="currentColor"><path d="M27 0H12Q0 0 0 12v8q0 12 12 12h12v-8H13q-5 0-5-5v-6q0-5 5-5h14Z"/><path fill-rule="evenodd" d="M30 0h15q14 0 14 14v4q0 14-14 14H30Zm8 8v16h6q7 0 7-7v-2q0-7-7-7Z"/><path d="M87 0H71q-10 0-10 10t10 10h6q4 0 4 2t-4 2H61v8h17q11 0 11-10T78 12h-6q-3 0-3-2t3-2h15Z"/><path fill="#ffc230" d="M-4-3h7v7h-7z"/></g></symbol></svg>
+</body>
+</html>
