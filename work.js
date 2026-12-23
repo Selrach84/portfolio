@@ -227,7 +227,7 @@ export const shots = [
 // From the public résumé. The last item lists project slugs from that role.
 export const career = [
   ['Building software', [
-    ['2024 to now', 'Founder and principal engineer', 'MagnifAI', ['knowledge-search', 'gohighlevel-mcp', 'echo', 'receiptiq']],
+    ['2023 to now', 'Founder and principal engineer', 'MagnifAI', ['knowledge-search', 'gohighlevel-mcp', 'echo', 'receiptiq']],
     ['Jul to Sep 2026', 'AI systems engineer', 'Real estate consulting firm, USA. Contract.', ['qa-classifier', 'agent-fleet', 'api-performance', 'crm-sync']],
     ['May to Jun 2026', 'AI automation engineer', 'Property services firm, Australia. Contract.', ['sophie-sales-assistant', 'competitor-audit']]
   ]],
